@@ -1,0 +1,34 @@
+[
+  {
+    "_id": {
+      "$oid": "66f2c3000000000000000001"
+    },
+    "nombre": "Ana Gómez",
+    "bioGuid": "cms://bio-ana",
+    "avatarUrl": "https://cdn.example.com/ana.png",
+    "redes": [
+      {
+        "k": "twitter",
+        "v": "https://twitter.com/anagomez"
+      },
+      {
+        "k": "github",
+        "v": "https://github.com/anagomez"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "66f2c3000000000000000002"
+    },
+    "nombre": "Juan Pérez",
+    "bioGuid": "cms://bio-juan",
+    "avatarUrl": "https://cdn.example.com/juan.png",
+    "redes": [
+      {
+        "k": "linkedin",
+        "v": "https://linkedin.com/in/juanperez"
+      }
+    ]
+  }
+]

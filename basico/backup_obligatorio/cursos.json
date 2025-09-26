@@ -1,0 +1,67 @@
+[
+  {
+    "_id": {
+      "$oid": "66f2b2000000000000000001"
+    },
+    "slug": "node-desde-cero",
+    "titulo": "Node.js desde cero",
+    "categoriaId": {
+      "$oid": "66f2a1000000000000000002"
+    },
+    "fechaPublicacion": {
+      "$date": "2025-01-15T00:00:00Z"
+    },
+    "imagenPortada": "https://cdn.example.com/node.png",
+    "descripcionGuid": "cms://curso-node",
+    "autores": [
+      {
+        "id": {
+          "$oid": "66f2c3000000000000000001"
+        },
+        "nombre": "Ana Gómez"
+      }
+    ],
+    "lecciones": [
+      {
+        "id": {
+          "$oid": "66f2d4000000000000000001"
+        },
+        "titulo": "Introducción",
+        "duracionSegundos": 300,
+        "orden": 1
+      },
+      {
+        "id": {
+          "$oid": "66f2d4000000000000000002"
+        },
+        "titulo": "Conceptos Avanzados",
+        "duracionSegundos": 600,
+        "orden": 2
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "66f2b2000000000000000002"
+    },
+    "slug": "react-basico",
+    "titulo": "React Básico",
+    "categoriaId": {
+      "$oid": "66f2a1000000000000000001"
+    },
+    "fechaPublicacion": {
+      "$date": "2025-02-01T00:00:00Z"
+    },
+    "imagenPortada": "https://cdn.example.com/react.png",
+    "descripcionGuid": "cms://curso-react",
+    "autores": [
+      {
+        "id": {
+          "$oid": "66f2c3000000000000000002"
+        },
+        "nombre": "Juan Pérez"
+      }
+    ],
+    "lecciones": []
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "_id": {
+      "$oid": "66f2d4000000000000000001"
+    },
+    "cursoId": {
+      "$oid": "66f2b2000000000000000001"
+    },
+    "categoriaId": {
+      "$oid": "66f2a1000000000000000002"
+    },
+    "titulo": "Introducción",
+    "orden": 1,
+    "duracionSegundos": 300,
+    "fechaPublicacion": {
+      "$date": "2025-01-15T00:00:00Z"
+    },
+    "videoGuid": "s3://video-node-intro",
+    "transcripcionGuid": "cms://trans-node-intro",
+    "esPreview": true,
+    "autor": {
+      "id": {
+        "$oid": "66f2c3000000000000000001"
+      },
+      "nombre": "Ana Gómez"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66f2d4000000000000000002"
+    },
+    "cursoId": {
+      "$oid": "66f2b2000000000000000001"
+    },
+    "categoriaId": {
+      "$oid": "66f2a1000000000000000002"
+    },
+    "titulo": "Conceptos Avanzados",
+    "orden": 2,
+    "duracionSegundos": 600,
+    "fechaPublicacion": {
+      "$date": "2025-01-20T00:00:00Z"
+    },
+    "videoGuid": "s3://video-node-avanzado",
+    "transcripcionGuid": "cms://trans-node-avanzado",
+    "esPreview": false,
+    "autor": {
+      "id": {
+        "$oid": "66f2c3000000000000000001"
+      },
+      "nombre": "Ana Gómez"
+    }
+  }
+]

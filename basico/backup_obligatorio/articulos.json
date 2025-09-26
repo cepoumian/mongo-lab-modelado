@@ -1,0 +1,16 @@
+[
+  {
+    "_id": {
+      "$oid": "66f2e5000000000000000001"
+    },
+    "cursoId": {
+      "$oid": "66f2b2000000000000000001"
+    },
+    "titulo": "Guía de instalación",
+    "articuloGuid": "cms://art-node-guia",
+    "orden": 1,
+    "fechaPublicacion": {
+      "$date": "2025-01-16T00:00:00Z"
+    }
+  }
+]

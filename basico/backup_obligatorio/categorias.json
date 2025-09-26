@@ -1,0 +1,16 @@
+[
+  {
+    "_id": {
+      "$oid": "66f2a1000000000000000001"
+    },
+    "slug": "frontend",
+    "nombre": "Front End"
+  },
+  {
+    "_id": {
+      "$oid": "66f2a1000000000000000002"
+    },
+    "slug": "backend",
+    "nombre": "Back End"
+  }
+]
