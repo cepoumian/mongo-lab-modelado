@@ -1,0 +1,83 @@
+[
+  {
+    "_id": {
+      "$oid": "77f2a1000000000000000001"
+    },
+    "slug": "front-end",
+    "nombre": "Front End",
+    "padreId": null,
+    "ancestros": [],
+    "ruta": "front-end",
+    "profundidad": 0,
+    "orden": 1
+  },
+  {
+    "_id": {
+      "$oid": "77f2a1000000000000000002"
+    },
+    "slug": "react",
+    "nombre": "React",
+    "padreId": {
+      "$oid": "77f2a1000000000000000001"
+    },
+    "ancestros": [
+      {
+        "$oid": "77f2a1000000000000000001"
+      }
+    ],
+    "ruta": "front-end/react",
+    "profundidad": 1,
+    "orden": 1
+  },
+  {
+    "_id": {
+      "$oid": "77f2a1000000000000000003"
+    },
+    "slug": "testing",
+    "nombre": "Testing",
+    "padreId": {
+      "$oid": "77f2a1000000000000000002"
+    },
+    "ancestros": [
+      {
+        "$oid": "77f2a1000000000000000001"
+      },
+      {
+        "$oid": "77f2a1000000000000000002"
+      }
+    ],
+    "ruta": "front-end/react/testing",
+    "profundidad": 2,
+    "orden": 1
+  },
+  {
+    "_id": {
+      "$oid": "77f2a1000000000000000004"
+    },
+    "slug": "devops",
+    "nombre": "DevOps",
+    "padreId": null,
+    "ancestros": [],
+    "ruta": "devops",
+    "profundidad": 0,
+    "orden": 2
+  },
+  {
+    "_id": {
+      "$oid": "77f2a1000000000000000005"
+    },
+    "slug": "docker",
+    "nombre": "Docker",
+    "padreId": {
+      "$oid": "77f2a1000000000000000004"
+    },
+    "ancestros": [
+      {
+        "$oid": "77f2a1000000000000000004"
+      }
+    ],
+    "ruta": "devops/docker",
+    "profundidad": 1,
+    "orden": 1
+  }
+]

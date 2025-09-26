@@ -1,0 +1,22 @@
+[
+  {
+    "_id": {
+      "$oid": "88f2a1000000000000000001"
+    },
+    "slug": "basico",
+    "nombre": "Básico",
+    "nivelAcceso": "basico",
+    "descripcion": "Acceso limitado a cursos públicos",
+    "precioMensual": 0
+  },
+  {
+    "_id": {
+      "$oid": "88f2a1000000000000000002"
+    },
+    "slug": "premium",
+    "nombre": "Premium",
+    "nivelAcceso": "premium",
+    "descripcion": "Acceso completo a todos los cursos",
+    "precioMensual": 15
+  }
+]

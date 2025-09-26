@@ -1,0 +1,20 @@
+[
+  {
+    "videoId": {
+      "$oid": "66f2d4000000000000000001"
+    },
+    "vistasAcumuladas": 1240,
+    "actualizadoEn": {
+      "$date": "2025-09-20T12:00:00Z"
+    }
+  },
+  {
+    "videoId": {
+      "$oid": "66f2d4000000000000000002"
+    },
+    "vistasAcumuladas": 860,
+    "actualizadoEn": {
+      "$date": "2025-09-20T12:00:00Z"
+    }
+  }
+]

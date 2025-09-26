@@ -1,0 +1,38 @@
+[
+  {
+    "_id": {
+      "$oid": "99f2b2000000000000000001"
+    },
+    "nombre": "Carlos López",
+    "email": "carlos@example.com",
+    "estado": "activo",
+    "suscripciones": [
+      {
+        "planId": {
+          "$oid": "88f2a1000000000000000002"
+        },
+        "estado": "activa",
+        "iniciaEn": {
+          "$date": "2025-01-01T00:00:00Z"
+        },
+        "terminaEn": null,
+        "renovacionAuto": true
+      }
+    ],
+    "compras": []
+  },
+  {
+    "_id": {
+      "$oid": "99f2b2000000000000000002"
+    },
+    "nombre": "Lucía Ramírez",
+    "email": "lucia@example.com",
+    "estado": "activo",
+    "suscripciones": [],
+    "compras": [
+      {
+        "$oid": "66f2b2000000000000000001"
+      }
+    ]
+  }
+]
